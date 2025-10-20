@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-fr="Oil & Filter Service - AutoFix" data-ar="خدمة الزيت والفلتر - أوتو فيكس">
+      Oil & Filter Service - AutoFix
+    </title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="/oil/style.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER NAVIGATION ===== -->
+    <header id="header">
+      <nav>
+        <div class="nav-bar container">
+          <div class="logo">
+            <a href="/index.html">
+              <img src="/assets photo/logo.png" alt="AutoFix" />
+            </a>
+          </div>
+
+          <ul class="nav-links">
+            <li>
+              <a href="/index.html" data-fr="HOME" data-ar="الرئيسية">HOME</a>
+            </li>
+            <li>
+              <a href="#about" data-fr="ABOUT" data-ar="معلومات عنا">ABOUT</a>
+            </li>
+            <li>
+              <a href="#service" data-fr="SERVICE" data-ar="الخدمات">SERVICE</a>
+            </li>
+            <li>
+              <a href="#client" data-fr="CLIENT" data-ar="العملاء">CLIENT</a>
+            </li>
+            <li>
+              <button class="nbtn" data-fr="Contact Us" data-ar="اتصل بنا">
+                Contact Us
+              </button>
+            </li>
+            <li class="lang-switcher">
+              <button id="translate-btn" class="small-btn">
+                🌐 Lang ENG / AR
+              </button>
+              <ul id="lang-menu" class="lang-menu">
+                <li data-lang="fr">English</li>
+                <li data-lang="ar">العربية</li>
+              </ul>
+            </li>
+          </ul>
+
+          <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <br /><br /><br /><br /><br />
+    <h1
+      class="section-header"
+      data-fr="Oil & Filter Change Service"
+      data-ar="خدمة تغيير الزيت والفلتر"
+    >
+      Oil & Filter Change Service
+      <span class="pulse"><i class="fas fa-oil-can"></i></span>
+    </h1>
+    <p
+      class="section-header"
+      data-fr="Maintain your car's performance with premium oil, filters, and a full inspection service."
+      data-ar="حافظ على أداء سيارتك باستخدام زيوت ومرشحات عالية الجودة مع خدمة فحص شاملة."
+    >
+      Maintain your car’s performance with premium oil, filters, and a full
+      inspection service.
+    </p>
+
+    <!-- ===== SERVICE DETAILS ===== -->
+<section class="scanner-details container">
+  <!-- Oil Change -->
+  <div class="detail-card scanner-glow">
+    <div class="scanner-beam"></div>
+    <img
+      src="/assets photo/3bc0e5d37463fe8e4dd19570100f1a58.jpg"
+      alt="Oil Change"
+    />
+
+    <!-- Badge Fog Title -->
+    <div class="fog-badge">
+      <span data-fr="Free Service" data-ar="خدمة مجانية">Service Gratuit</span>
+    </div>
+
+    <h3
+      data-fr="Oil Change + Filter Replacement"
+      data-ar="تغيير الزيت + استبدال الفلاتر"
+    >
+      <i class="fas fa-oil-can"></i> Oil Change + Filter Replacement
+    </h3>
+
+    <p
+      data-fr="We use top-quality oils recommended by manufacturers to ensure maximum protection and engine longevity."
+      data-ar="نستخدم زيوت عالية الجودة موصى بها من قبل الشركات المصنعة لضمان أقصى حماية وطول عمر للمحرك."
+    >
+      We use top-quality oils recommended by manufacturers to ensure maximum
+      protection and engine longevity.
+    </p>
+
+    <ul class="features-list">
+      <li data-fr="Oil Filter Replacement" data-ar="استبدال فلتر الزيت">
+        <span>Oil Filter Replacement</span>
+      </li>
+      <li data-fr="Air Filter Inspection" data-ar="فحص فلتر الهواء">
+        <span>Air Filter Inspection</span>
+      </li>
+      <li data-fr="Cabin Filter Cleaning" data-ar="تنظيف فلتر المقصورة">
+        <span>Cabin Filter Cleaning</span>
+      </li>
+      <li data-fr="Cleaning of oil system (if required)" data-ar="تنظيف نظام الزيت (عند الحاجة)">
+        <span>Cleaning of oil system (if required)</span>
+      </li>
+      <li data-fr="Top-up of essential fluids" data-ar="تعبئة السوائل الأساسية">
+        <span>Top-up of essential fluids</span>
+      </li>
+      <li data-fr="Full engine oil replacement" data-ar="استبدال زيت المحرك بالكامل">
+        <span>Full engine oil replacement</span>
+      </li>
+    </ul>
+
+    <a data-fr="Appointment " data-ar="موعد" href="/login/index.html" class="btn-feature">Appointment </a>
+  </div>
+</section>
+
+
+    <!-- ===== FOOTER / BACK ===== -->
+    <div class="back-btn">
+      <a
+        href="/index.html"
+        data-fr="Back to Home"
+        data-ar="العودة إلى الصفحة الرئيسية"
+      >
+        <i class="fas fa-arrow-left"></i> Back to Home
+      </a>
+    </div>
+
+    <script>
+  // ===== عناصر اللغة =====
+  const btn = document.getElementById("translate-btn"); // زر تغيير اللغة
+  const menu = document.getElementById("lang-menu"); // قائمة اللغات
+  const items = menu.querySelectorAll("li"); // عناصر اللغات في القائمة
+
+  // ===== عرض / إخفاء القائمة عند الضغط على الزر =====
+  btn.addEventListener("click", (e) => {
+    e.stopPropagation(); // منع غلق القائمة فور الضغط
+    menu.classList.toggle("show");
+  });
+
+  // ===== إخفاء القائمة عند الضغط في أي مكان آخر =====
+  document.addEventListener("click", () => {
+    menu.classList.remove("show");
+  });
+
+  // ===== اختيار لغة =====
+  items.forEach(item => {
+    item.addEventListener("click", () => {
+      const lang = item.getAttribute("data-lang"); // نعرف اللغة المختارة
+
+      // تحديث نص الزر حسب اللغة
+      if(lang === "fr") btn.textContent = "🌐 English";
+      if(lang === "ar") btn.textContent = "🌐 العربية";
+
+      // ===== ترجمة كل العناصر =====
+      translatePage(lang);
+
+      // إخفاء القائمة بعد الاختيار
+      menu.classList.remove("show");
+    });
+  });
+
+  // ===== دالة ترجمة الصفحة =====
+  function translatePage(lang) {
+    // كل العناصر التي تحتوي على data-fr و data-ar
+    const elements = document.querySelectorAll("[data-fr][data-ar]");
+
+    elements.forEach(el => {
+      if(lang === "fr") {
+        el.textContent = el.getAttribute("data-fr"); // تعيين النص الفرنسي
+      } else if(lang === "ar") {
+        el.textContent = el.getAttribute("data-ar"); // تعيين النص العربي
+      }
+    });
+  }
+</script>
+  </body>
+</html>

@@ -1,0 +1,465 @@
+ <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoFix - Pro Car Service</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/style.css" />
+    
+    
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header id="header">
+      <div class="container">
+        <nav>
+          <div class="nav-bar">
+            <div class="logo">
+              <img src="/assets photo/logo.png" alt="AutoFix Logo" />
+            
+            </div>
+            <ul class="nav-links">
+  <li><a href="#home" data-fr="HOME" data-ar="الرئيسية">HOME</a></li>
+  <li><a href="#about" data-fr="ABOUT" data-ar="معلومات عنا">ABOUT</a></li>
+  <li><a href="#service" data-fr="SERVICE" data-ar="خدمات">SERVICE</a></li>
+  <li><a href="#client" data-fr="CLIENT" data-ar="عملاء">CLIENT</a></li>
+  <li>
+    <button class="nbtn" data-fr="Contact Us" data-ar="اتصل بنا">Contact Us</button>
+  </li>
+  <li class="lang-switcher">
+  <button id="translate-btn" class="small-btn">🌐 Lang ENG / AR</button>
+  <ul id="lang-menu" class="lang-menu">
+    <li data-lang="fr">English</li>
+    <li data-lang="ar">العربية</li>
+  </ul>
+</li>
+
+
+
+  </li>
+</ul>
+
+            <div class="mobile-toggle">
+              <i class="fas fa-bars"></i>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- EXPERIENCE SECTION -->
+    <section
+      id="experience"
+      style="
+        font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto,
+          'Helvetica Neue', Arial;
+        padding: 40px;
+        background: #89cada;
+      "
+    >
+      <div class="container">
+        <div class="section-header">
+          <br />
+          <br />
+          <h2 data-fr="Our Experience" data-ar="خبرتنا">Our Experience</h2>
+          <p
+            data-fr="AutoFix has over 10 years of experience delivering premium automotive services to our clients."
+            data-ar="لدى AutoFix أكثر من 10 سنوات من الخبرة في تقديم خدمات السيارات المميزة لعملائنا."
+          ></p>
+        </div>
+        <div
+          style="
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            align-items: stretch;
+          "
+        >
+          <!-- Card 1 -->
+          <div
+            style="
+              flex: 1 1 320px;
+              background: #89cada;
+              border-radius: 12px;
+              box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+              overflow: hidden;
+              display: flex;
+              flex-direction: column;
+            "
+          >
+            <div style="width: 100%; height: 220px; object-fit: cover">
+              <img
+                src="/assets photo/b5cb72be7650a31915c372bca729e52d.jpg"
+                alt="Expert Mechanics"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                  display: block;
+                "
+              />
+            </div>
+            <div style="padding: 16px">
+              <h3 data-fr="Expert Mechanics" data-ar="ميكانيكيون خبراء">Expert Mechanics</h3>
+              <p style="margin: 0 0 12px 0; color: #374151" data-fr="Our certified mechanics bring years of experience in
+                diagnostics, repairs, and maintenance." data-ar="يتمتع ميكانيكيونا المعتمدون بسنوات من الخبرة في التشخيص والإصلاح والصيانة."> Our certified mechanics bring years of experience in
+                diagnostics, repairs, and maintenance.</p>
+
+
+
+               
+              </p>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div
+            style="
+              flex: 1 1 320px;
+              background: #89cada;
+              border-radius: 12px;
+              box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+              overflow: hidden;
+              display: flex;
+              flex-direction: column;
+            "
+          >
+            <div style="width: 100%; height: 220px; object-fit: cover">
+              <img
+                src="/assets photo/header.png"
+                alt="Advanced Equipment"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                  display: block;
+                "
+              />
+            </div>
+            <div style="padding: 16px">
+              <h3 data-fr="Advanced Equipment" data-ar="معدات متطورة">Advanced Equipment</h3>
+              <p style="margin: 0 0 12px 0; color: #374151" data-fr="  We use state-of-the-art tools and technology to ensure the
+                highest quality service." data-ar="نستخدم أحدث الأدوات والتقنيات لضمان تقديم خدمة بأعلى جودة.">
+                We use state-of-the-art tools and technology to ensure the
+                highest quality service.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="service" id="service">
+      <div class="container">
+        <div class="section-header">
+          <p
+            data-fr="We offer a wide range of automotive services to keep your vehicle running smoothly and safely."
+            data-ar="نقدم مجموعة واسعة من خدمات السيارات للحفاظ على أداء سيارتك بشكل ممتاز وآمن."
+          ></p>
+        </div>
+        <div class="service__grid">
+          <!-- Service Cards -->
+           <div class="service__card">
+  <div class="service__image">
+    <img src="/assets photo/9.jpg" alt="Oil Change Service" />
+    <div class="service__icon"><i class="fas fa-oil-can"></i></div>
+  </div>
+
+  <div class="service__content">
+    <h4 data-fr="Oil Change Service" data-ar="خدمة تغيير الزيت">Oil Change Service</h4>
+
+    <p
+      data-fr="Our Oil Change Service includes a full oil replacement, filter change if needed, and a quick vehicle check to keep your engine clean, efficient, and long-lasting."
+      data-ar="خدمة تغيير الزيت لدينا تشمل استبدال الزيت بالكامل، وتبديل الفلتر عند الحاجة، مع فحص سريع للسيارة للحفاظ على نظافة وكفاءة المحرك وإطالة عمره.">
+      Our Oil Change Service includes a full oil replacement, filter change if needed, and a quick vehicle check to keep your engine clean, efficient, and long-lasting.
+    </p>
+
+    <a href="/oil/index.html" class="nbtn"
+       data-fr="Book Now" data-ar="احجز الآن">Book Now</a>
+  </div>
+</div>
+
+          
+
+          
+          
+ 
+           <div class="service__card">
+            <div class="service__image">
+              <img src="/assets photo/88.jpg" alt="Engine Diagnostics" />
+              <div class="service__icon"><i class="fas fa-car"></i></div>
+            </div>
+            <div class="service__content">
+              <h4 data-fr="Smart Car Solutions" data-ar="حلول السيارات الذكية">Smart Car Solutions</h4>
+              <p data-fr="Our Smart Car Solutions bring together advanced diagnostics, performance optimization, and feature activation in one place. Keep your vehicle running smoothly, efficiently, and unlock its full potential with our expert services."
+              data-ar="حلول السيارات الذكية لدينا تجمع بين التشخيص المتقدم، تحسين الأداء، وتفعيل المزايا المخفية في مكان واحد. حافظ على سيارتك بأفضل أداء وكفاءة واستفد من كامل إمكانياتها مع خدماتنا المتخصصة.">
+                "Our Smart Car Solutions bring together advanced diagnostics, performance optimization, and feature activation in one place. Keep your vehicle running smoothly, efficiently, and unlock its full potential with our expert services."
+              </p>
+              <a href="/engine diagnostic/engine-diagnostics.html" class="nbtn"
+                 data-fr="Enter Diagnostics" data-ar="المزيد">Enter Diagnostics</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-fr="Customer Testimonials" data-ar="آراء العملاء">Customer Testimonials</h2>
+          <p data-fr="Don't just take our word for it - hear what our satisfied customers
+            have to say about our services." data-ar="لا تكتفِ بكلامنا فقط – استمع إلى ما يقوله عملاؤنا الراضون عن خدماتن">
+            Don't just take our word for it - hear what our satisfied customers
+            have to say about our services.
+          </p>
+        </div>
+        <div class="testimonials-container">
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img
+                src="/assets photo/papa.jpg"
+                alt="Khelil Fouad"
+                class="testimonial-img"
+              />
+              <div class="testimonial-info">
+                <h4 data-fr="Khelil Fouad" data-ar="خليل فؤاد">Khelil Fouad</h4>
+                <p data-fr="Regular Customer" data-ar="زبون دائم" >Regular Customer</p>
+              </div>
+            </div>
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text" data-fr="Their expertise truly shines through in every interaction. I've
+              been bringing my cars here for years and the service is
+              consistently excellent." data-ar="تظهر خبرتهم بوضوح في كل تعامل. لقد كنت أحضر سياراتي إلى هنا منذ سنوات، والخدمة دائمًا ممتازة.">
+              Their expertise truly shines through in every interaction. I've
+              been bringing my cars here for years and the service is
+              consistently excellent.
+            </p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img
+                src="/assets photo/kamel.jpg"
+                alt="Med Kamel"
+                class="testimonial-img"
+              />
+              <div class="testimonial-info">
+                <h4 data-fr="Med kamel" data-ar="محمد كمال">Med Kamel</h4>
+                <p data-fr="First-time Customer" data-ar="زبون لأول مرة">First-time Customer</p>
+              </div>
+            </div>
+            <div class="stars">★★★★☆</div>
+            <p class="testimonial-text" data-fr="Service rapide et professionnel. My car was ready sooner than
+              expected and the pricing was transparent with no surprises." data-ar="خدمة سريعة واحترافية. كانت سيارتي جاهزة في وقت أقصر مما توقعت، وكانت الأسعار واضحة دون أي مفاجآت.">
+              Service rapide et professionnel. My car was ready sooner than
+              expected and the pricing was transparent with no surprises.
+            </p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img
+                src="/assets photo/rafik.jpg"
+                alt="Abd Rafik"
+                class="testimonial-img"
+              />
+              <div class="testimonial-info">
+                <h4 data-fr="Abd Rafik" data-ar="عبد رفيق">Abd Rafik</h4>
+                <p data-fr="Business Client" data-ar="عميل تجاري">Business Client</p>
+              </div>
+            </div>
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text" data-fr="Excellent work, très satisfait! They maintain our company's fleet
+              of vehicles and the uptime has improved significantly since we
+              started using their services." data-ar="عمل ممتاز، وأنا راضٍ جدًا! إنهم يتولون صيانة أسطول سيارات شركتنا، وقد تحسنت نسبة جاهزية المركبات بشكل كبير منذ أن بدأنا باستخدام خدماتهم.">
+              Excellent work, très satisfait! They maintain our company's fleet
+              of vehicles and the uptime has improved significantly since we
+              started using their services.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+<footer class="vip-footer">
+  <div class="footer-overlay">
+    <div class="footer-content">
+      <!-- Section Logo et Description -->
+      <div class="footer-section">
+        <div class="logo-section">
+          <div class="logo">
+            <i class="fas fa-car"></i>
+            <span>AutoFix<span class="vip-text">VIP</span></span>
+          </div>
+          <p
+            data-fr="Service automobile d'exception pour une expérience unique. Votre véhicule mérite le meilleur, nous vous offrons l'excellence."
+            data-ar="خدمة سيارات مميزة لتجربة فريدة. سيارتك تستحق الأفضل، نحن نقدم لك التميز."
+          ></p>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Section Liens Rapides -->
+      <div class="footer-section">
+        <h3 class="section-title" data-fr="Services VIP" data-ar="خدمات VIP">Services VIP</h3>
+        <ul class="footer-links">
+          <li>
+            <a href="#"><i class="fas fa-chevron-right"></i>
+              <span data-fr="Entretien Premium" data-ar="صيانة مميزة">Entretien Premium</span></a>
+          </li>
+          <li>
+            <a href="#"><i class="fas fa-chevron-right"></i>
+              <span data-fr="Réparation Exclusive" data-ar="إصلاح حصري">Réparation Exclusive</span></a>
+          </li>
+          <li>
+            <a href="#"><i class="fas fa-chevron-right"></i>
+              <span data-fr="Service Concierge" data-ar="خدمة الكونسيرج">Service Concierge</span></a>
+          </li>
+          <li>
+            <a href="#"><i class="fas fa-chevron-right"></i>
+              <span data-fr="Assistance 24/7" data-ar="مساعدة 24/7">Assistance 24/7</span></a>
+          </li>
+          <li>
+            <a href="#"><i class="fas fa-chevron-right"></i>
+              <span data-fr="Véhicule de Remplacement" data-ar="سيارة بديلة">Véhicule de Remplacement</span></a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Section Contact -->
+      <div class="footer-section">
+        <h3 class="section-title" data-fr="Contact VIP" data-ar="اتصال VIP">Contact VIP</h3>
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong data-fr="Showroom Principal" data-ar="المعرض الرئيسي">Showroom Principal</strong>
+              <p>123 Avenue des Champs-Élysées<br />75008 Paris</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <strong data-fr="Ligne Directe VIP" data-ar="الخط المباشر VIP">Ligne Directe VIP</strong>
+              <p>+33 1 45 67 89 00</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong data-fr="Email Privé" data-ar="البريد الخاص">Email Privé</strong>
+              <p>vip@autofix.fr</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section Newsletter -->
+      <div class="footer-section">
+        <h3 class="section-title" data-fr="Newsletter Exclusive" data-ar="النشرة الإخبارية الحصرية">Newsletter Exclusive</h3>
+        <p class="newsletter-desc" data-fr="Recevez nos offres VIP et actualités en avant-première" data-ar="استقبل عروضنا الحصرية وأخبار VIP أولاً">
+          Recevez nos offres VIP et actualités en avant-première
+        </p>
+        <form class="newsletter-form">
+          <div class="input-group">
+            <input
+              type="email"
+              placeholder="Votre email privilégié"
+              data-ar="بريدك الإلكتروني المميز"
+              required
+            />
+            <button type="submit">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+        </form>
+        <div class="security-badge">
+          <i class="fas fa-lock"></i>
+          <span data-fr="Vos données sont sécurisées" data-ar="بياناتك آمنة">Vos données sont sécurisées</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="footer-bottom-content">
+        <div class="copyright">
+          <p data-fr="&copy; 2024 AutoFix VIP. Tous droits réservés." data-ar="&copy; 2024 AutoFix VIP. جميع الحقوق محفوظة.">
+            &copy; 2024 AutoFix VIP. Tous droits réservés.
+          </p>
+        </div>
+        <div class="legal-links">
+          <a href="#" data-fr="Confidentialité" data-ar="الخصوصية">Confidentialité</a>
+          <a href="#" data-fr="Conditions VIP" data-ar="شروط VIP">Conditions VIP</a>
+          <a href="#" data-fr="Mentions Légales" data-ar="الإشعارات القانونية">Mentions Légales</a>
+        </div>
+        <div class="payment-methods">
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-cc-amex"></i>
+          <i class="fab fa-cc-paypal"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<script>
+  // ===== عناصر اللغة =====
+  const btn = document.getElementById("translate-btn"); // زر تغيير اللغة
+  const menu = document.getElementById("lang-menu"); // قائمة اللغات
+  const items = menu.querySelectorAll("li"); // عناصر اللغات في القائمة
+
+  // ===== عرض / إخفاء القائمة عند الضغط على الزر =====
+  btn.addEventListener("click", (e) => {
+    e.stopPropagation(); // منع غلق القائمة فور الضغط
+    menu.classList.toggle("show");
+  });
+
+  // ===== إخفاء القائمة عند الضغط في أي مكان آخر =====
+  document.addEventListener("click", () => {
+    menu.classList.remove("show");
+  });
+
+  // ===== اختيار لغة =====
+  items.forEach(item => {
+    item.addEventListener("click", () => {
+      const lang = item.getAttribute("data-lang"); // نعرف اللغة المختارة
+
+      // تحديث نص الزر حسب اللغة
+      if(lang === "fr") btn.textContent = "🌐 English";
+      if(lang === "ar") btn.textContent = "🌐 العربية";
+
+      // ===== ترجمة كل العناصر =====
+      translatePage(lang);
+
+      // إخفاء القائمة بعد الاختيار
+      menu.classList.remove("show");
+    });
+  });
+
+  // ===== دالة ترجمة الصفحة =====
+  function translatePage(lang) {
+    // كل العناصر التي تحتوي على data-fr و data-ar
+    const elements = document.querySelectorAll("[data-fr][data-ar]");
+
+    elements.forEach(el => {
+      if(lang === "fr") {
+        el.textContent = el.getAttribute("data-fr"); // تعيين النص الفرنسي
+      } else if(lang === "ar") {
+        el.textContent = el.getAttribute("data-ar"); // تعيين النص العربي
+      }
+    });
+  }
+</script>
+
+  </body>
+</html>

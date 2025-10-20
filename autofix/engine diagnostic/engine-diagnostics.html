@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Engine Diagnostics - AutoFix</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/engine diagnostic/styles.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER NAVIGATION ===== -->
+    <header id="header">
+      <nav>
+        <div class="nav-bar container">
+          <div class="logo">
+            <a href="/index.html">
+              <img src="/assets photo/logo.png" alt="AutoFix" />
+            </a>
+            
+          </div>
+          <ul class="nav-links">
+            <li><a href="#home" data-fr="HOME" data-ar="الرئيسية">HOME</a></li>
+            <li><a href="#about" data-fr="ABOUT" data-ar="معلومات عنا">ABOUT</a></li>
+            <li><a href="#service" data-fr="SERVICE" data-ar="خدمات">SERVICE</a></li>
+            <li><a href="#client" data-fr="CLIENT" data-ar="عملاء">CLIENT</a></li>
+            <li>
+              <button class="nbtn" data-fr="Contact Us" data-ar="اتصل بنا">Contact Us</button>
+            </li>
+            <!-- زر تغيير اللغة -->
+            <li class="lang-switcher">
+              <button id="translate-btn" class="small-btn">🌐 Lang ENG / AR</button>
+              <ul id="lang-menu" class="lang-menu">
+                <li data-lang="fr">English</li>
+                <li data-lang="ar">العربية</li>
+              </ul>
+            </li>
+          </ul>
+          <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Header -->
+    <br><br><br><br><br>
+    <h1 class="section-header" data-fr="Advanced Engine Diagnostics" data-ar="تشخيص متقدم للمحرك">
+      Advanced Engine Diagnostics
+      <span class="pulse"><i class="fas fa-bolt"></i></span>
+    </h1>
+    <p class="section-header" data-fr="Explore our cutting-edge diagnostic services and performance optimization solutions" data-ar="استكشف خدمات التشخيص المتقدمة لدينا وحلول تحسين الأداء">
+      Explore our cutting-edge diagnostic services and
+      <strong>performance optimization solutions</strong>
+    </p>
+
+    <!-- Services Grid -->
+    <section class="scanner-details container">
+      <!-- Auto Scanner -->
+      <div class="detail-card scanner-glow">
+        <div class="scanner-beam"></div>
+        <img src="/assets photo/scaner.jpg" alt="Auto Scanner" />
+        <h3 data-fr="Auto Scanner" data-ar="ماسح السيارات"><i class="fas fa-search"></i> Auto Scanner</h3>
+        <p data-fr="Read error codes and analyze performance data with our advanced diagnostic scanners." data-ar="اقرأ رموز الأخطاء وحلل بيانات الأداء باستخدام ماسحات التشخيص المتقدمة لدينا.">
+          Read error codes and analyze performance data with our advanced
+          diagnostic scanners.
+        </p>
+        <a href="/engine diagnostic/+engine.html" class="nbtn" data-fr="Enter Diagnostics" data-ar="ابدأ التشخيص">
+          <i class="fas fa-arrow-right"></i> Enter Diagnostics
+        </a>
+      </div>
+
+      <!-- Optimization -->
+      <div class="detail-card scanner-glow">
+        <div class="scanner-beam"></div>
+        <img src="/assets photo/+.jpg" alt="Optimization" />
+        <h3 data-fr="Optimization" data-ar="تحسين الأداء"><i class="fas fa-bolt"></i> Optimization</h3>
+        <p data-fr="Enhance fuel efficiency and ensure smooth engine performance with our optimization tools." data-ar="حسن كفاءة الوقود وتأكد من أداء سلس للمحرك باستخدام أدوات التحسين لدينا.">
+          Enhance fuel efficiency and ensure smooth engine performance with our
+          optimization tools.
+        </p>
+        <a href="/engine diagnostic/+stage.html" class="nbtn" data-fr="Learn More" data-ar="اعرف أكثر">
+          <i class="fas fa-arrow-right"></i> Learn More
+        </a>
+      </div>
+
+      <!-- Activation Key -->
+      <div class="detail-card scanner-glow">
+        <div class="scanner-beam"></div>
+        <img src="/assets photo/d6e129bd980a6c41517d4810491729ec.jpg" alt="Activation Key" />
+        <h3 data-fr="Activation Key" data-ar="مفتاح التفعيل"><i class="fas fa-key"></i> Activation Key</h3>
+        <p data-fr="Unlock hidden electronic functions in your car with specialized activation keys." data-ar="افتح الوظائف الإلكترونية المخفية في سيارتك باستخدام مفاتيح تفعيل متخصصة.">
+          Unlock hidden electronic functions in your car with specialized
+          activation keys.
+        </p>
+        <a href="/engine diagnostic/key.html" class="nbtn" data-fr="Get Key" data-ar="احصل على المفتاح">
+          <i class="fas fa-arrow-right"></i> Get Key
+        </a>
+      </div>
+    </section>
+
+    <!-- Back Button -->
+    <div class="back-btn">
+      <a href="/index.html" data-fr="Back to Home" data-ar="العودة إلى الصفحة الرئيسية">
+        <i class="fas fa-arrow-left"></i> Back to Home
+      </a>
+    </div>
+
+   <script>
+  // ===== عناصر اللغة =====
+  const btn = document.getElementById("translate-btn"); // زر تغيير اللغة
+  const menu = document.getElementById("lang-menu"); // قائمة اللغات
+  const items = menu.querySelectorAll("li"); // عناصر اللغات في القائمة
+
+  // ===== عرض / إخفاء القائمة عند الضغط على الزر =====
+  btn.addEventListener("click", (e) => {
+    e.stopPropagation(); // منع غلق القائمة فور الضغط
+    menu.classList.toggle("show");
+  });
+
+  // ===== إخفاء القائمة عند الضغط في أي مكان آخر =====
+  document.addEventListener("click", () => {
+    menu.classList.remove("show");
+  });
+
+  // ===== اختيار لغة =====
+  items.forEach(item => {
+    item.addEventListener("click", () => {
+      const lang = item.getAttribute("data-lang"); // نعرف اللغة المختارة
+
+      // تحديث نص الزر حسب اللغة
+      if(lang === "fr") btn.textContent = "🌐 English";
+      if(lang === "ar") btn.textContent = "🌐 العربية";
+
+      // ===== ترجمة كل العناصر =====
+      translatePage(lang);
+
+      // إخفاء القائمة بعد الاختيار
+      menu.classList.remove("show");
+    });
+  });
+
+  // ===== دالة ترجمة الصفحة =====
+  function translatePage(lang) {
+    // كل العناصر التي تحتوي على data-fr و data-ar
+    const elements = document.querySelectorAll("[data-fr][data-ar]");
+
+    elements.forEach(el => {
+      if(lang === "fr") {
+        el.textContent = el.getAttribute("data-fr"); // تعيين النص الفرنسي
+      } else if(lang === "ar") {
+        el.textContent = el.getAttribute("data-ar"); // تعيين النص العربي
+      }
+    });
+  }
+</script>
+  </body>
+</html>

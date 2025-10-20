@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rendez-vous - AutoFix</title>
+<style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+    body {background:#f5f7fa; display:flex; justify-content:center; align-items:center; min-height:100vh; padding:20px;}
+    .container {display:flex; max-width:900px; width:100%; background:white; border-radius:20px; box-shadow:0 15px 30px rgba(0,0,0,0.2); overflow:hidden;}
+    .left-panel {flex:1; background: #89cada; color:white; padding:40px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center;}
+    .left-panel h2 {font-size:28px; margin-bottom:20px;}
+    .left-panel p {font-size:16px; line-height:1.6;}
+    .right-panel {flex:1; padding:40px;}
+    .logo {text-align:center; margin-bottom:30px;}
+    .logo h1 {color:#000000; font-size:32px; font-weight:700;}
+    .form-header {text-align:center; margin-bottom:30px;}
+    .form-header h2 {color:#333; font-size:24px; margin-bottom:10px;}
+    .form-header p {color:#666; font-size:14px;}
+    .form-group {margin-bottom:20px;}
+    .form-group label {display:block; margin-bottom:8px; color:#333; font-weight:500; font-size:14px;}
+    select, input, textarea {width:100%; padding:12px 15px; border:1px solid #ddd; border-radius:10px; font-size:16px; transition:all 0.3s ease;}
+    select:focus, input:focus, textarea:focus {border-color:#2575fc; box-shadow:0 0 0 3px rgba(37,117,252,0.1); outline:none;}
+    textarea {resize:vertical;}
+    .btn-submit {width:100%; padding:15px; background:linear-gradient(135deg,#6071d6 0%,#2575fc 100%); color:white; border:none; border-radius:10px; font-size:16px; font-weight:600; cursor:pointer; transition:all 0.3s ease;}
+    .btn-submit:hover {transform:translateY(-3px); box-shadow:0 5px 15px rgba(37,117,252,0.4);}
+    .summary {margin-top:25px; padding:15px; background:#f0f4ff; border-radius:10px; font-size:14px; color:#333;}
+    @media(max-width:768px){.container{flex-direction:column;}.left-panel,.right-panel{padding:30px 20px;}}
+    .brand-wrapper {display:flex; align-items:center; gap:10px;}
+    .brand-wrapper img {width:40px; display:none; border-radius:5px; border:1px solid #ddd;}
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="left-panel">
+        <h2>Bienvenue chez AutoFix</h2>
+        <p>Réservez votre rendez-vous facilement et profitez de nos services automobiles professionnels : diagnostics moteur, huile, suspension, pneus et clés d'activation.</p>
+    </div>
+    <div class="right-panel">
+        <div class="logo"><h1>AUTOFIX</h1></div>
+        <div class="form-header">
+            <h2>Prendre un Rendez-vous</h2>
+            <p>Remplissez le formulaire ci-dessous pour réserver votre service.</p>
+        </div>
+        <form id="rendezvous-form">
+            <div class="form-group">
+                <label for="fullname">Nom complet</label>
+                <input type="text" id="fullname" class="form-control" placeholder="Votre nom complet" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Adresse email</label>
+                <input type="email" id="email" class="form-control" placeholder="votre@email.com" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Numéro de téléphone</label>
+                <input type="tel" id="phone" class="form-control" placeholder="+213 123 456 789" required>
+            </div>
+            <div class="form-group">
+                <label for="service">Type de service</label>
+                <select id="service" required>
+                    <option value="" disabled selected>Sélectionnez un service</option>
+                    <option value="diagnostic">Diagnostic moteur</option>
+                    <option value="oil">Changement d'huile</option>
+                    <option value="suspension">Vérification suspension</option>
+                    <option value="tires">Service pneus</option>
+                    <option value="activation-key">Clé d'activation</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="brand">Marque</label>
+                <div class="brand-wrapper">
+                    <select id="brand" name="brand" required>
+                        <option value="" disabled selected>Sélectionnez une marque</option>
+                        <option  value="toyota">Toyota</option>
+                        <option value="bmw">BMW</option>
+                        <option value="mercedes">Mercedes</option>
+                        <option value="renault">Renault</option>
+                    </select>
+                    <img id="brand-placeholder" src="" alt="Logo Marque">
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="model">Modèle</label>
+                <select id="model" name="model" required>
+                    <option value="" disabled selected>Sélectionnez un modèle</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="year">Année</label>
+                <input type="number" id="year" class="form-control" placeholder="2015" min="1900" max="2099" required>
+            </div>
+            <div class="form-group">
+                <label for="notes">Description / Remarques</label>
+                <textarea id="notes" rows="4" placeholder="Décrivez votre demande ou problème"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="datetime">Date & Heure souhaitée</label>
+                <input type="datetime-local" id="datetime" required>
+            </div>
+            <button type="submit" class="btn-submit">Réserver</button>
+        </form>
+        <div class="summary" id="summary">
+            Remplissez le formulaire pour voir le résumé ici.
+        </div>
+    </div>
+</div>
+
+<script>
+const modelsByBrand = {
+    toyota: ["Corolla","Camry","Yaris","RAV4"],
+    bmw: ["Series 3","Series 5","X3","X5"],
+    mercedes: ["C-Class","E-Class","GLA","GLE"],
+    renault: ["Clio","Megane","Captur","Kadjar"]
+};
+
+const logosByBrand = {
+    toyota: "data:image/png;base64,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",
+    bmw: "https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg",
+    mercedes: "data:image/png;base64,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",
+    renault: "data:image/png;base64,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"
+};
+
+const brandSelect = document.getElementById('brand');
+const modelSelect = document.getElementById('model');
+const brandPlaceholder = document.getElementById('brand-placeholder');
+const form = document.getElementById('rendezvous-form');
+const summary = document.getElementById('summary');
+
+// Afficher le logo de la marque
+brandSelect.addEventListener('change', ()=>{
+    const brand = brandSelect.value;
+    if(brand && logosByBrand[brand]){
+        brandPlaceholder.src = logosByBrand[brand];
+        brandPlaceholder.style.display = "block";
+    } else {
+        brandPlaceholder.style.display = "none";
+    }
+    // remplir modèles
+    const models = modelsByBrand[brand] || [];
+    modelSelect.innerHTML = '<option value="" disabled selected>Sélectionnez un modèle</option>';
+    models.forEach(model=>{
+        const option = document.createElement('option');
+        option.value = model;
+        option.textContent = model;
+        modelSelect.appendChild(option);
+    });
+    updateSummary();
+});
+
+modelSelect.addEventListener('change', updateSummary);
+form.addEventListener('input', updateSummary);
+
+function updateSummary(){
+    summary.innerHTML = `
+        <p><strong>Nom:</strong> ${form.fullname.value || '-'}</p>
+        <p><strong>Email:</strong> ${form.email.value || '-'}</p>
+        <p><strong>Téléphone:</strong> ${form.phone.value || '-'}</p>
+        <p><strong>Service:</strong> ${form.service.value || '-'}</p>
+        <p><strong>Marque:</strong> ${form.brand.value || '-'}</p>
+        <p><strong>Modèle:</strong> ${form.model.value || '-'}</p>
+        <p><strong>Année:</strong> ${form.year.value || '-'}</p>
+        <p><strong>Description:</strong> ${form.notes.value || '-'}</p>
+        <p><strong>Date & Heure:</strong> ${form.datetime.value || '-'}</p>
+        <hr>
+        <p><strong>À propos d'AutoFix:</strong> Diagnostics moteur, huile, suspension, pneus, optimisation ECU et clés d'activation. Localisé à Alger. Téléphone: +213 123 456 789, Email: contact@autofix.com</p>
+    `;
+}
+
+form.addEventListener('submit', e=>{
+    e.preventDefault();
+    alert('Votre rendez-vous a été enregistré !');
+});
+</script>
+</body>
+</html>
